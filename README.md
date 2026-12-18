@@ -1,5 +1,6 @@
 # MediGuide AI - Medicine Scanner
 
+link :- https://marufmediguide.netlify.app/
 ![MediGuide AI Screenshot](/screenshot.png)
 
 MediGuide AI is a modern web application designed to help users scan and identify medicines. Built with a focus on simplicity and a medical-grade aesthetic, it provides a seamless experience for uploading medicine images and receiving AI-powered analysis.
